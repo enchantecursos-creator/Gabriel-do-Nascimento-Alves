@@ -1,6 +1,6 @@
 # Gabriel-do-Nascimento-Alves
 
-![DSC03879](https://github.com/user-attachments/assets/5dcb2275-6de3-44b4-82c9-390b0ae82a90)
+
 
 
 
@@ -83,10 +83,4 @@ I believe technology should reduce friction, increase efficiency and generate me
 
 
 
-Se quiser, posso agora:
-
-* Criar uma versão ainda mais estratégica para parecer mais sênior
-* Ou uma versão mais enxuta
-* Ou estruturar um README específico para um repositório de automação
-
-Qual nível você quer transmitir: pleno forte ou quase sênior?
+![DSC03879](https://github.com/user-attachments/assets/5dcb2275-6de3-44b4-82c9-390b0ae82a90)
